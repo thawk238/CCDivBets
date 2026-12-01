@@ -1,0 +1,344 @@
+{
+  "season": 2026,
+  "week": 12,
+  "fetched_at": "2026-12-01T13:20:04.672671+00:00",
+  "source_url": "https://sports.yahoo.com/nfl/standings/",
+  "divisions": {
+    "nfc-south": [
+      {
+        "yahoo_city": "Carolina",
+        "team_id": "CAR",
+        "wins": 6,
+        "losses": 5,
+        "ties": 0,
+        "pct": ".545",
+        "pf": 292,
+        "pa": 289
+      },
+      {
+        "yahoo_city": "Tampa Bay",
+        "team_id": "TB",
+        "wins": 3,
+        "losses": 8,
+        "ties": 0,
+        "pct": ".273",
+        "pf": 243,
+        "pa": 247
+      },
+      {
+        "yahoo_city": "Atlanta",
+        "team_id": "ATL",
+        "wins": 3,
+        "losses": 8,
+        "ties": 0,
+        "pct": ".273",
+        "pf": 215,
+        "pa": 286
+      },
+      {
+        "yahoo_city": "New Orleans",
+        "team_id": "NO",
+        "wins": 3,
+        "losses": 8,
+        "ties": 0,
+        "pct": ".273",
+        "pf": 224,
+        "pa": 276
+      }
+    ],
+    "nfc-north": [
+      {
+        "yahoo_city": "Chicago",
+        "team_id": "CHI",
+        "wins": 9,
+        "losses": 2,
+        "ties": 0,
+        "pct": ".818",
+        "pf": 301,
+        "pa": 232
+      },
+      {
+        "yahoo_city": "Detroit",
+        "team_id": "DET",
+        "wins": 8,
+        "losses": 3,
+        "ties": 0,
+        "pct": ".727",
+        "pf": 323,
+        "pa": 259
+      },
+      {
+        "yahoo_city": "Minnesota",
+        "team_id": "MIN",
+        "wins": 8,
+        "losses": 3,
+        "ties": 0,
+        "pct": ".727",
+        "pf": 214,
+        "pa": 175
+      },
+      {
+        "yahoo_city": "Green Bay",
+        "team_id": "GB",
+        "wins": 6,
+        "losses": 5,
+        "ties": 0,
+        "pct": ".545",
+        "pf": 239,
+        "pa": 247
+      }
+    ],
+    "nfc-east": [
+      {
+        "yahoo_city": "NY Giants",
+        "team_id": "NYG",
+        "wins": 7,
+        "losses": 3,
+        "ties": 1,
+        "pct": ".682",
+        "pf": 260,
+        "pa": 244
+      },
+      {
+        "yahoo_city": "Washington",
+        "team_id": "WAS",
+        "wins": 5,
+        "losses": 5,
+        "ties": 1,
+        "pct": ".500",
+        "pf": 245,
+        "pa": 260
+      },
+      {
+        "yahoo_city": "Dallas",
+        "team_id": "DAL",
+        "wins": 5,
+        "losses": 7,
+        "ties": 0,
+        "pct": ".417",
+        "pf": 375,
+        "pa": 351
+      },
+      {
+        "yahoo_city": "Philadelphia",
+        "team_id": "PHI",
+        "wins": 4,
+        "losses": 7,
+        "ties": 0,
+        "pct": ".364",
+        "pf": 206,
+        "pa": 275
+      }
+    ],
+    "nfc-west": [
+      {
+        "yahoo_city": "San Francisco",
+        "team_id": "SF",
+        "wins": 10,
+        "losses": 1,
+        "ties": 0,
+        "pct": ".909",
+        "pf": 336,
+        "pa": 223
+      },
+      {
+        "yahoo_city": "LA Rams",
+        "team_id": "LAR",
+        "wins": 7,
+        "losses": 4,
+        "ties": 0,
+        "pct": ".636",
+        "pf": 274,
+        "pa": 200
+      },
+      {
+        "yahoo_city": "Seattle",
+        "team_id": "SEA",
+        "wins": 6,
+        "losses": 5,
+        "ties": 0,
+        "pct": ".545",
+        "pf": 240,
+        "pa": 195
+      },
+      {
+        "yahoo_city": "Arizona",
+        "team_id": "ARI",
+        "wins": 3,
+        "losses": 9,
+        "ties": 0,
+        "pct": ".250",
+        "pf": 208,
+        "pa": 350
+      }
+    ],
+    "afc-east": [
+      {
+        "yahoo_city": "Buffalo",
+        "team_id": "BUF",
+        "wins": 10,
+        "losses": 1,
+        "ties": 0,
+        "pct": ".909",
+        "pf": 326,
+        "pa": 218
+      },
+      {
+        "yahoo_city": "New England",
+        "team_id": "NE",
+        "wins": 6,
+        "losses": 5,
+        "ties": 0,
+        "pct": ".545",
+        "pf": 256,
+        "pa": 252
+      },
+      {
+        "yahoo_city": "NY Jets",
+        "team_id": "NYJ",
+        "wins": 4,
+        "losses": 8,
+        "ties": 0,
+        "pct": ".333",
+        "pf": 244,
+        "pa": 290
+      },
+      {
+        "yahoo_city": "Miami",
+        "team_id": "MIA",
+        "wins": 1,
+        "losses": 10,
+        "ties": 0,
+        "pct": ".091",
+        "pf": 169,
+        "pa": 273
+      }
+    ],
+    "afc-north": [
+      {
+        "yahoo_city": "Cincinnati",
+        "team_id": "CIN",
+        "wins": 8,
+        "losses": 3,
+        "ties": 0,
+        "pct": ".727",
+        "pf": 317,
+        "pa": 224
+      },
+      {
+        "yahoo_city": "Pittsburgh",
+        "team_id": "PIT",
+        "wins": 7,
+        "losses": 4,
+        "ties": 0,
+        "pct": ".636",
+        "pf": 241,
+        "pa": 206
+      },
+      {
+        "yahoo_city": "Cleveland",
+        "team_id": "CLE",
+        "wins": 6,
+        "losses": 5,
+        "ties": 0,
+        "pct": ".545",
+        "pf": 201,
+        "pa": 236
+      },
+      {
+        "yahoo_city": "Baltimore",
+        "team_id": "BAL",
+        "wins": 4,
+        "losses": 8,
+        "ties": 0,
+        "pct": ".333",
+        "pf": 265,
+        "pa": 320
+      }
+    ],
+    "afc-west": [
+      {
+        "yahoo_city": "Denver",
+        "team_id": "DEN",
+        "wins": 8,
+        "losses": 3,
+        "ties": 0,
+        "pct": ".727",
+        "pf": 241,
+        "pa": 237
+      },
+      {
+        "yahoo_city": "Kansas City",
+        "team_id": "KC",
+        "wins": 8,
+        "losses": 3,
+        "ties": 0,
+        "pct": ".727",
+        "pf": 281,
+        "pa": 176
+      },
+      {
+        "yahoo_city": "Las Vegas",
+        "team_id": "LV",
+        "wins": 5,
+        "losses": 7,
+        "ties": 0,
+        "pct": ".417",
+        "pf": 291,
+        "pa": 340
+      },
+      {
+        "yahoo_city": "LA Chargers",
+        "team_id": "LAC",
+        "wins": 1,
+        "losses": 10,
+        "ties": 0,
+        "pct": ".091",
+        "pf": 178,
+        "pa": 301
+      }
+    ],
+    "afc-south": [
+      {
+        "yahoo_city": "Jacksonville",
+        "team_id": "JAX",
+        "wins": 8,
+        "losses": 3,
+        "ties": 0,
+        "pct": ".727",
+        "pf": 324,
+        "pa": 187
+      },
+      {
+        "yahoo_city": "Houston",
+        "team_id": "HOU",
+        "wins": 5,
+        "losses": 6,
+        "ties": 0,
+        "pct": ".455",
+        "pf": 285,
+        "pa": 245
+      },
+      {
+        "yahoo_city": "Indianapolis",
+        "team_id": "IND",
+        "wins": 3,
+        "losses": 9,
+        "ties": 0,
+        "pct": ".250",
+        "pf": 241,
+        "pa": 331
+      },
+      {
+        "yahoo_city": "Tennessee",
+        "team_id": "TEN",
+        "wins": 1,
+        "losses": 10,
+        "ties": 0,
+        "pct": ".091",
+        "pf": 217,
+        "pa": 327
+      }
+    ]
+  }
+}
