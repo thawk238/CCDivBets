@@ -1,10 +1,10 @@
 {
   "season": 2026,
   "week": 15,
-  "computed_at": "2026-12-22T17:22:06.851711+00:00",
+  "computed_at": "2026-12-22T17:32:30.828045+00:00",
   "standings_source": {
-    "path": "data\\standings\\2026-wk15.json",
-    "fetched_at": "2026-12-22T17:22:06.760153+00:00"
+    "path": "data/standings/2026-wk15.json",
+    "fetched_at": "2026-12-22T17:32:30.777286+00:00"
   },
   "bettors": {
     "bettor-1": {
