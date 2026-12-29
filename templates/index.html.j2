@@ -25,7 +25,8 @@
   .board-head .week{color:var(--muted); font-size:.85rem; font-weight:600; text-transform:uppercase; letter-spacing:.08em;}
   .board-head .updated{color:var(--muted); font-size:.72rem; margin-top:3px;}
 
-  .reports-cta{display:flex; flex-direction:column; gap:3px; background:linear-gradient(120deg,var(--card),#171f34); border:1px solid var(--gold); border-radius:14px; padding:18px 22px; margin-bottom:26px; text-decoration:none; transition:border-color .15s, transform .1s;}
+  .reports-cta{display:flex; flex-direction:column; gap:3px; background:linear-gradient(120deg,var(--card),#171f34); border:1px solid var(--gold); border-radius:14px; padding:18px 22px; flex:1 1 260px; text-decoration:none; transition:border-color .15s, transform .1s;}
+  .cta-row{display:flex; flex-wrap:wrap; gap:12px; margin-bottom:26px;}
   .reports-cta:hover{transform:translateY(-1px);}
   .reports-cta .cta-label{font-family:var(--font-display); font-weight:400; text-transform:uppercase; letter-spacing:.02em; font-size:1.6rem; color:var(--gold);}
   .reports-cta .cta-sub{color:var(--ink); font-size:.85rem; opacity:.85;}
@@ -114,10 +115,16 @@
       </div>
     </div>
 
+    <div class="cta-row">
     <a class="reports-cta" href="reports.html">
       <span class="cta-label">Reports</span>
       <span class="cta-sub">Preseason scouting report + a fresh write-up every week →</span>
     </a>
+    <a class="reports-cta" href="scenarios.html">
+      <span class="cta-label">Scenarios</span>
+      <span class="cta-sub">What can still change, and what it would do to the pool →</span>
+    </a>
+    </div>
 
     <div class="section-title">Leaderboard</div>
     <div class="section-sub">Tiebreak order: perfect divisions → top-2 bonuses → bottom-2 bonuses → total exact hits{% if tiebreaker.designated_week %} → Week {{ tiebreaker.designated_week }} point-total guess{% endif %}.</div>

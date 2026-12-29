@@ -1,0 +1,35 @@
+{
+  "season": 2026,
+  "week": 16,
+  "title": "Scenarios",
+  "subtitle": "What can still change in the last two weeks, and what it would do to the pool.",
+  "intro": "If every favorite wins from here, no division changes order and the pool finishes exactly as it stands today. The chances below come from simulating the last 32 games 20,000 times on the real schedule.",
+  "forecast": [
+    {"name": "Cadegn", "now": 71, "avg": 69, "range": "55–80", "first": "97.6%"},
+    {"name": "Dilger", "now": 48, "avg": 49, "range": "40–57", "first": "~0%"},
+    {"name": "Dustin", "now": 51, "avg": 49, "range": "42–57", "first": "~0%"},
+    {"name": "Tom", "now": 48, "avg": 48, "range": "40–57", "first": "0.1%"},
+    {"name": "Hume", "now": 42, "avg": 45, "range": "37–54", "first": "0.9%"},
+    {"name": "Mike T", "now": 42, "avg": 43, "range": "34–51", "first": "0.6%"},
+    {"name": "Farmer", "now": 30, "avg": 40, "range": "30–55", "first": "0.9%"}
+  ],
+  "forecast_note": "2nd place is the real race. Dustin finishes with at least a share of it 36% of the time, Farmer 32%, and Dilger 25%.",
+  "races": [
+    {"change": "Lions pass Bears", "division": "NFC North", "chance": "36%", "needs": "Detroit wins at Chicago in Week 17. The winner takes the division.", "impact": "Cadegn, Dilger, Tom, Farmer +9; Mike T, Dustin, Hume +3 (if Chicago finishes 2nd)"},
+    {"change": "Saints pass Buccaneers for 2nd", "division": "NFC South", "chance": "36%", "needs": "New Orleans beats Atlanta in Week 17, then beats Tampa Bay in Week 18.", "impact": "Mike T, Dilger, Hume +3; Dustin, Tom -3"},
+    {"change": "Titans pass Colts", "division": "AFC South", "chance": "35%", "needs": "Tennessee gains one game on Indianapolis. The Titans win a tie on head-to-head.", "impact": "Farmer +16; Cadegn -16; everyone else -8"},
+    {"change": "Falcons pass Saints", "division": "NFC South", "chance": "27%", "needs": "Atlanta beats New Orleans in Week 17, and then either Atlanta beats Carolina or the Saints lose to Tampa Bay.", "impact": "Cadegn +8; Dustin, Hume, Farmer +3; Mike T, Dilger, Tom -3"},
+    {"change": "Browns pass Steelers", "division": "AFC North", "chance": "26%", "needs": "Cleveland gains one game on Pittsburgh.", "impact": "All seven +3 (if Cincinnati stays 1st)"},
+    {"change": "Commanders pass Giants", "division": "NFC East", "chance": "22%", "needs": "Washington gains one game on New York. The Commanders win a tie on head-to-head.", "impact": "Dilger, Tom, Farmer +3; Cadegn -3"},
+    {"change": "Chiefs pass Broncos", "division": "AFC West", "chance": "13%", "needs": "Kansas City wins both games and Denver loses to the Chargers in Week 18.", "impact": "Mike T, Hume +9; Tom +3; Dilger, Farmer -3; Cadegn, Dustin -9"},
+    {"change": "Eagles pass Cowboys", "division": "NFC East", "chance": "6%", "needs": "Dallas loses both games and Philadelphia beats the Giants in Week 18.", "impact": "Dilger, Farmer +3; Cadegn, Tom -3"},
+    {"change": "Bengals lose first", "division": "AFC North", "chance": "6%", "needs": "Cincinnati loses both games and either Cleveland or Pittsburgh wins both.", "impact": "Depends on the order. Best case is +6 for Mike T, Dustin, Tom"}
+  ],
+  "locked_note": "The AFC East and NFC West can't change order. The Jaguars, Panthers, Bills, and 49ers have won their divisions.",
+  "ties": [
+    {"pair": "Dilger and Tom", "perfect": 1, "top2": 1, "bottom2": 2, "exact": 11, "chance": "42%"},
+    {"pair": "Mike T and Hume", "perfect": 1, "top2": 1, "bottom2": 2, "exact": 9, "chance": "63%"}
+  ],
+  "ties_note": "These pairs are level on every tiebreaker so far. If they finish that way, it goes to the closest guess of a designated week's total points, and then a coin flip.",
+  "method": "Week 17 chances use betting lines as of December 29. Week 18 has no lines yet, so those use a power rating built from this season's results. Neither accounts for teams resting starters. Division ties follow the NFL's tiebreaker rules. Point changes assume nothing else moves."
+}

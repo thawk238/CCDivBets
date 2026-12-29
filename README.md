@@ -117,6 +117,7 @@ data/
   scores/<season>-wkNN.json          # derived points per bettor per week
   weekly_facts/<season>-wkNN.json    # derived stats for that week's analysis
   weekly_writeups/<season>-wkNN.json # that week's commentary (hand-written)
+  scenarios.json                     # Scenarios page: a snapshot, refresh by asking Claude
   preseason_facts.json / preseason_writeup.json   # one-time preseason report
 
 scripts/
